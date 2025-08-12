@@ -1,0 +1,15 @@
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\bin\Debug\net9.0\PantherPeManagement.DAL.deps.json
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\bin\Debug\net9.0\PantherPeManagement.DAL.runtimeconfig.json
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\bin\Debug\net9.0\PantherPeManagement.DAL.dll
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\bin\Debug\net9.0\PantherPeManagement.DAL.pdb
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.csproj.AssemblyReference.cache
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.AssemblyInfoInputs.cache
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.AssemblyInfo.cs
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.sourcelink.json
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.dll
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\refint\PantherPeManagement.DAL.dll
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.pdb
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\PantherPeManagement.DAL.genruntimeconfig.cache
+C:\Users\Admin\Desktop\.NET\PRN222\PRN222_3w\PantherPeManagement.DAL\obj\Debug\net9.0\ref\PantherPeManagement.DAL.dll

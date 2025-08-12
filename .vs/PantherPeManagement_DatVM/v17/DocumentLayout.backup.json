@@ -1,0 +1,270 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\privacy.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\pages\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement.dal\\repositories\\pantherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|solutionrelative:pantherpemanagement.dal\\repositories\\pantherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement_datvm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D78BDF69-20E5-4DC2-ADC8-E4FE65885166}|PantherPeManagement_DatVM\\PantherPeManagement_DatVM.csproj|solutionrelative:pantherpemanagement_datvm\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63307364-5ED4-4D1B-BCF2-A7C05CC2CD42}|PantherPeManagement.BLL\\PantherPeManagement.BLL.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement.bll\\interface\\ipantherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63307364-5ED4-4D1B-BCF2-A7C05CC2CD42}|PantherPeManagement.BLL\\PantherPeManagement.BLL.csproj|solutionrelative:pantherpemanagement.bll\\interface\\ipantherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{63307364-5ED4-4D1B-BCF2-A7C05CC2CD42}|PantherPeManagement.BLL\\PantherPeManagement.BLL.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement.bll\\services\\pantherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{63307364-5ED4-4D1B-BCF2-A7C05CC2CD42}|PantherPeManagement.BLL\\PantherPeManagement.BLL.csproj|solutionrelative:pantherpemanagement.bll\\services\\pantherservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement.dal\\interface\\ipantherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|solutionrelative:pantherpemanagement.dal\\interface\\ipantherrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|c:\\users\\admin\\desktop\\.net\\prn222\\prn222_3w\\pantherpemanagement.dal\\pantherdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A79B920B-9FD5-4164-8C37-A641E91DDC9D}|PantherPeManagement.DAL\\PantherPeManagement.DAL.csproj|solutionrelative:pantherpemanagement.dal\\pantherdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{e8b06f52-6d01-11d2-aa7d-00c04f990343}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Privacy.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Privacy.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Privacy.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Privacy.cshtml.cs",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Privacy.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:20:35.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:20:30.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:15:08.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Index.cshtml",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:14:59.232Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB8AAABdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:13:45.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Login.cshtml.cs",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:05:46.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Login.cshtml",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Pages\\Login.cshtml",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Pages\\Login.cshtml",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Pages\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-12T09:05:39.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PantherService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.BLL\\Services\\PantherService.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement.BLL\\Services\\PantherService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.BLL\\Services\\PantherService.cs",
+              "RelativeToolTip": "PantherPeManagement.BLL\\Services\\PantherService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABcAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:01:41.467Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IPantherService.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.BLL\\Interface\\IPantherService.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement.BLL\\Interface\\IPantherService.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.BLL\\Interface\\IPantherService.cs",
+              "RelativeToolTip": "PantherPeManagement.BLL\\Interface\\IPantherService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T09:00:57.373Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "PantherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\Repositories\\PantherRepository.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement.DAL\\Repositories\\PantherRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\Repositories\\PantherRepository.cs",
+              "RelativeToolTip": "PantherPeManagement.DAL\\Repositories\\PantherRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:57:07.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IPantherRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\Interface\\IPantherRepository.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement.DAL\\Interface\\IPantherRepository.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\Interface\\IPantherRepository.cs",
+              "RelativeToolTip": "PantherPeManagement.DAL\\Interface\\IPantherRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:54:40.599Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PantherDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\PantherDbContext.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement.DAL\\PantherDbContext.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement.DAL\\PantherDbContext.cs",
+              "RelativeToolTip": "PantherPeManagement.DAL\\PantherDbContext.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:50:10.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Program.cs",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\Program.cs",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAQwCMAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T08:41:28.153Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\appsettings.json",
+              "RelativeDocumentMoniker": "PantherPeManagement_DatVM\\appsettings.json",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\.NET\\PRN222\\PRN222_3w\\PantherPeManagement_DatVM\\appsettings.json",
+              "RelativeToolTip": "PantherPeManagement_DatVM\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-12T08:39:54.297Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

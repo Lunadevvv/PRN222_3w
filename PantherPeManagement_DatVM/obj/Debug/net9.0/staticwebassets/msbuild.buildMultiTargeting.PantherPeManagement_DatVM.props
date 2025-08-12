@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\PantherPeManagement_DatVM.props" />
+</Project>
